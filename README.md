@@ -48,6 +48,14 @@ na primeira vez que o spotify ou o música estiverem abertos, o macos pergunta s
 
 **pra atualizar:** feche o liland (ícone de cápsula › sair do liland), baixe o zip de novo e repita a partir do passo 2. quando o mac perguntar, escolha *substituir*.
 
+**pelo terminal:** se preferir, um comando só baixa a última versão, confere se o arquivo é o mesmo publicado aqui no github e instala na pasta aplicativos. assim o mac não mostra o aviso dos passos 3 e 4, e o nowplayinghelper também não precisa ser liberado. abra o terminal (<kbd>⌘</kbd> <kbd>espaço</kbd>, digite *terminal* e aperte <kbd>enter</kbd>), cole o comando e aperte <kbd>enter</kbd>:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/sacis/Liland/main/scripts/install.sh | bash
+```
+
+o mesmo comando também atualiza: ele fecha o liland, troca pela versão nova e abre de novo.
+
 ## ★ deezer, youtube e outros sites
 
 spotify e apple music funcionam direto. pro resto (deezer, youtube, tidal e o que mais tocar no navegador), o liland usa uma peça extra, o nowplayinghelper, que o mac pede pra liberar do mesmo jeito que o próprio liland:
@@ -192,6 +200,14 @@ this only needs to be done once. after that liland opens normally and sits in th
 the first time spotify or music is open, macos asks whether liland can control them. just click ok. if you deny it by accident, you can allow it later in system settings › privacy & security › automation.
 
 **to update:** quit liland (capsule icon › quit liland), download the zip again and repeat from step 2. when the mac asks, choose *replace*.
+
+**from the terminal:** if you prefer, a single command downloads the latest version, checks that the file is the same one published here on github and installs it in the applications folder. this way the mac doesn't show the warning from steps 3 and 4, and nowplayinghelper doesn't need to be allowed either. open terminal (<kbd>⌘</kbd> <kbd>space</kbd>, type *terminal* and press <kbd>return</kbd>), paste the command and press <kbd>return</kbd>:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/sacis/Liland/main/scripts/install.sh | bash
+```
+
+the same command also updates: it quits liland, swaps in the new version and opens it again. its messages are in portuguese, like the build script's.
 
 ## ★ deezer, youtube and other sites
 
