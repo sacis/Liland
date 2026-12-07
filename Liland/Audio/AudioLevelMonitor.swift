@@ -26,7 +26,11 @@ final class AudioLevelMonitor {
         didSet {
             guard adjustments != oldValue else { return }
             Preferences.savedAudioAdjustments = adjustments
-            processor?.apply(adjustments)
+            if let processor {
+                processor.apply(adjustments)
+            } else if isAdvanced {
+                update()
+            }
         }
     }
 
@@ -93,11 +97,18 @@ final class AudioLevelMonitor {
         }
     }
 
+    /// Adjusting mutes the player and plays its sound back through Liland, and that
+    /// switch cuts the sound for a moment. So it waits for the first change instead of
+    /// starting with Advanced, and stays until Advanced is off, even back at neutral.
+    private var needsProcessor: Bool {
+        isAdvanced && (processor != nil || adjustments != .neutral)
+    }
+
     private func startTap(for bundleID: String) {
         guard #available(macOS 14.4, *) else { return }
         let processes = ProcessAudioTap.processes(of: bundleID)
         let outputUID = ProcessAudioTap.defaultOutputDeviceUID
-        let sampleRate = isAdvanced ? ProcessAudioTap.defaultOutputSampleRate : nil
+        let sampleRate = needsProcessor ? ProcessAudioTap.defaultOutputSampleRate : nil
 
         if let current = tap as? ProcessAudioTap,
            current.processes == processes,
@@ -107,7 +118,7 @@ final class AudioLevelMonitor {
             return
         }
         stopTap()
-        guard !processes.isEmpty, let outputUID else { return }
+        guard isEnabled || sampleRate != nil, !processes.isEmpty, let outputUID else { return }
 
         adjustedSampleRate = sampleRate
         if let sampleRate {
