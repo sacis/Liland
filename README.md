@@ -42,6 +42,8 @@ precisa de **macos 14 (sonoma)** ou mais novo. dá pra conferir em  › sobre es
 3. abra o liland. como ele não vem da app store, o mac mostra um aviso dizendo que não pôde verificar o app. feche o aviso, **sem** clicar em *mover para o lixo*.
 4. vá em ajustes do sistema › privacidade e segurança, role até o final e clique em **abrir mesmo assim** ao lado da mensagem sobre o liland. o mac vai pedir sua senha.
 
+se clicou em *mover para o lixo* sem querer, abra a lixeira no dock, clique com o botão direito no liland e escolha *devolver*. ele volta pra pasta aplicativos, e é só repetir a partir do passo 3.
+
 isso só precisa ser feito uma vez. depois disso o liland abre normalmente e fica na barra de menus, com um ícone de cápsula.
 
 na primeira vez que o spotify ou o música estiverem abertos, o macos pergunta se o liland pode controlá-los. é só clicar em ok. se negar sem querer, dá pra liberar depois em ajustes do sistema › privacidade e segurança › automação.
@@ -186,6 +188,8 @@ requires **macos 14 (sonoma)** or newer. you can check under  › about this mac
 2. drag **liland** into the **applications** folder.
 3. open liland. since it doesn't come from the app store, the mac shows a warning saying it couldn't verify the app. close the warning **without** clicking *move to trash*.
 4. go to system settings › privacy & security, scroll to the bottom and click **open anyway** next to the message about liland. the mac will ask for your password.
+
+if you clicked *move to trash* by accident, open the trash in the dock, right-click liland and choose *put back*. it goes back to the applications folder, and you just repeat from step 3.
 
 this only needs to be done once. after that liland opens normally and sits in the menu bar, with a capsule icon.
 
