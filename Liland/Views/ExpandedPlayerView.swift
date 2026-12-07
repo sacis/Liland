@@ -32,6 +32,9 @@ struct ExpandedPlayerView: View {
                 .font(.system(size: 11, weight: .medium))
                 .foregroundStyle(.white.opacity(0.5))
             Spacer()
+            if nowPlaying.audioLevels.isSupported {
+                advancedButton
+            }
             if let player = nowPlaying.activePlayer, let icon = player.icon {
                 Button { player.open() } label: {
                     Image(nsImage: icon)
@@ -43,6 +46,25 @@ struct ExpandedPlayerView: View {
             }
         }
         .padding(.horizontal, 22)
+    }
+
+    /// The same switch as "Advanced" in the menu bar menu, where it's easy to miss.
+    private var advancedButton: some View {
+        let levels = nowPlaying.audioLevels
+        return Button {
+            levels.isAdvanced.toggle()
+            if levels.isAdvanced && AudioCapturePermission.status == .denied {
+                AudioCapturePermission.openSettings()
+            }
+        } label: {
+            Image(systemName: "slider.vertical.3")
+                .font(.system(size: 12, weight: .semibold))
+                .foregroundStyle(levels.isAdvanced ? nowPlaying.accentColor : .white.opacity(0.5))
+                .frame(width: 16, height: 16)
+                .contentShape(Rectangle())
+        }
+        .buttonStyle(.plain)
+        .help("Advanced")
     }
 
     private var trackInfo: some View {

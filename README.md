@@ -70,7 +70,7 @@ ficam todas no ícone de cápsula da barra de menus.
 
 **equalizador acompanha a música** faz as barrinhas seguirem a batida de verdade (macos 14.4 ou mais novo). na primeira vez, o macos pede permissão pro liland acessar o áudio. ele só mede o som na hora, não grava nem salva nada. se você negar, as barrinhas continuam com a animação de sempre e aparece no menu a opção *permitir acesso ao áudio nos ajustes…* pra liberar depois.
 
-**avançado** coloca controles de som embaixo do player aberto (também macos 14.4 ou mais novo, com a mesma permissão de áudio):
+**avançado** coloca controles de som embaixo do player aberto (também macos 14.4 ou mais novo, com a mesma permissão de áudio). também liga e desliga pelo ícone de controles no canto de cima do player:
 
 - **voz**, **guitarra**, **baixo** e **bateria** tocam só as partes que você escolher, no volume da música inteira. dá pra combinar mais de uma. clicar de novo numa parte tira ela, e tirando todas a música volta inteira. a guitarra só aparece nos macs com chip apple e, como usa uma separação à parte, leva um instante pra entrar quando é escolhida.
 - **volume de cada parte**: o botão ao lado do ↺ troca o equalizador por um controle de volume pra cada parte e um pra **outros**, que é o resto da música (teclados, cordas, sopros…), de 0 a 200%. dá pra tirar a voz pra cantar junto ou deixar o baixo mais alto pra tirar de ouvido. com alguma parte isolada, os volumes valem só entre as partes escolhidas. o volume geral continua o da música inteira.
@@ -215,7 +215,7 @@ they're all in the capsule icon in the menu bar.
 
 **equalizer follows the music** makes the bars follow the actual beat (macos 14.4 or newer). the first time, macos asks permission for liland to access audio. it only measures the sound in the moment, it doesn't record or save anything. if you deny it, the bars keep their usual animation and the menu shows *allow audio access in settings…* so you can allow it later.
 
-**advanced** adds sound controls below the open player (also macos 14.4 or newer, with the same audio permission):
+**advanced** adds sound controls below the open player (also macos 14.4 or newer, with the same audio permission). you can also turn it on and off with the controls icon at the top of the player:
 
 - **vocals**, **guitar**, **bass** and **drums** play only the parts you pick, at the volume of the full song. you can combine more than one. clicking a part again removes it, and removing all of them brings back the full song. guitar only shows up on macs with apple silicon and, since it uses a separate model, takes a moment to kick in when picked.
 - **part volumes**: the button next to ↺ swaps the equalizer for a volume control for each part plus one for **others**, which is the rest of the song (keys, strings, horns…), from 0 to 200%. you can remove the vocals to sing along or turn the bass up to learn it by ear. with any part isolated, the volumes only apply among the chosen parts. the overall volume is still that of the full song.
